@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intramurals Team</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+
+<!-- styling -->
+
+<style>
+    /* bg color */
+    body{
+        background-color: rgb(255, 255, 255);
+    }
+    /* header text color */
+    h1{
+        color: rgb(17, 25, 110);
+    }
+    /* input div styling*/
+    .input{
+        background-color: rgb(173, 216, 230);
+        border-radius: 25px;
+        width: 500px;
+        height: auto;
+        margin: 50px auto;
+        text-align: center;
+    }
+    /* button styling */
+    button{
+        background-color: rgb(13, 66, 88);
+        color: whitesmoke;
+    }
+    /* output div styling */
+    .output{
+        background-color: rgb(173, 216, 230);
+        width: 500px;
+        height: auto;
+        margin: 50px auto 0;
+        text-align: center;
+        font-size: 30px;
+    }
+
+</style>
+
+<body>
+    <!-- div container -->
+    <div id="1">
+    <center>
+        <!-- header -->
+     <h1>Intramurals Team Selector</h1>
+        <div class="input">
+
+        <!-- radio inputs -->
+        <p>Have you registered online?</p>
+        <input type="radio" id="yes" value="yes"> Yes
+        <input type="radio" id="no" value="no"> No
+
+        <p>Do you have a medical clearance?</p>
+        <input type="radio" id="yes2" value="yes2"> Yes
+        <input type="radio" id="no2" value="no2"> No
+
+        <br>
+
+        <!-- dropdown inputs -->
+        <p>Select Your Grade Level:</p>
+        <select id="gr">
+            <option value="7">Grade 7</option>
+            <option value="8">Grade 8</option>
+            <option value="9">Grade 9</option>
+            <option value="10">Grade 10</option>
+        </select>
+        <br>
+        <p>Select Your Section:</p>
+        <select id="sect">
+            <option value="e">Emerald</option>
+            <option value="r">Ruby</option>
+            <option value="s">Sapphire</option>
+            <option value="t">Topaz</option>
+            <option value="j">Jade</option> 
+        </select>
+        <br><br>
+
+        <!-- button to get team -->
+        <button type="button" py-click="get_team">Get Team</button>
+        <br><br>
+        </div>
+        
+        <div class="output" id="output"></div>
+        </center>
+
+        <!-- connects html to main.py -->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
